@@ -1,27 +1,41 @@
 "use client";
 
 import Link from "next/link";
-import { useRouter } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { ScanFace, LogIn, UserPlus } from "lucide-react";
 
 const Home = () => {
   const router = useRouter();
-  const [isCheckingAuth, setIsCheckingAuth] = useState(true);
+  const pathname = usePathname();
+
+  const [isLoggedIn, setIsLoggedIn] = useState(false);
+  const [user, setUser] = useState<any>(null);
 
   useEffect(() => {
-    // Check for user token
-    const userIsLoggedIn = localStorage.getItem("token");
+    const checkUser = async () => {
+      try {
+        const res = await fetch(`${process.env.NEXT_PUBLIC_BACKEND_URL}/me`, { credentials: "include" });
+        if (!res.ok) return;
+        const data = await res.json();
+        setUser(data.user);
+        setIsLoggedIn(true);
+      } catch (err) {
+        console.log(err);
+      }
+    };
 
-    if (userIsLoggedIn) {
+    checkUser();
+  }, [pathname]);
+
+  useEffect(() => {
+    if (isLoggedIn) {
       router.push("/dashboard");
-    } else {
-      setIsCheckingAuth(false);
     }
-  }, [router]);
+  }, [isLoggedIn, router]);
 
   // Loading state with dark mode support
-  if (isCheckingAuth) {
+  if (isLoggedIn) {
     return (
       <div className="min-h-screen flex items-center justify-center bg-slate-50 dark:bg-slate-950 transition-colors duration-200">
         <div className="flex flex-col items-center gap-4">
