@@ -50,10 +50,10 @@ const Sidebar = ({ isOpen, closeSidebar }: SidebarProps) => {
                         <LayoutDashboard size={20} />
                         <span className="font-medium">Dashboard</span>
                     </Link>
-                    <Link href="/classes" onClick={closeSidebar} className="flex items-center gap-3 px-4 py-3 hover:bg-slate-800 hover:text-white rounded-lg transition-colors">
+                    {/* <Link href="/classes" onClick={closeSidebar} className="flex items-center gap-3 px-4 py-3 hover:bg-slate-800 hover:text-white rounded-lg transition-colors">
                         <GraduationCap size={20} />
                         <span className="font-medium">Classes</span>
-                    </Link>
+                    </Link> */}
                     <Link href="/students" onClick={closeSidebar} className="flex items-center gap-3 px-4 py-3 hover:bg-slate-800 hover:text-white rounded-lg transition-colors">
                         <Users size={20} />
                         <span className="font-medium">Students</span>
