@@ -3,7 +3,9 @@
 import Link from "next/link";
 import {
     LayoutDashboard, GraduationCap, Users,
-    ScanFace, FileBarChart, Settings, LogOut, X
+    ScanFace, FileBarChart, Settings, LogOut, X,
+    FileStack,
+    SquareCenterlineDashedHorizontalIcon
 } from "lucide-react";
 
 interface SidebarProps {
@@ -24,7 +26,7 @@ const Sidebar = ({ isOpen, closeSidebar }: SidebarProps) => {
 
             {/* The Sidebar itself */}
             <aside
-                className={`fixed inset-y-0 left-0 z-50 w-64 bg-slate-900 text-slate-300 flex flex-col transition-transform duration-300 ease-in-out md:relative md:translate-x-0 ${isOpen ? "translate-x-0" : "-translate-x-full"
+                className={`fixed inset-y-0 left-0 z-50 w-72 bg-slate-900 text-slate-300 flex flex-col transition-transform duration-300 ease-in-out md:relative md:translate-x-0 ${isOpen ? "translate-x-0" : "-translate-x-full"
                     }`}
             >
                 {/* Logo Area & Mobile Close Button */}
@@ -65,6 +67,14 @@ const Sidebar = ({ isOpen, closeSidebar }: SidebarProps) => {
                     <Link href="/reports" onClick={closeSidebar} className="flex items-center gap-3 px-4 py-3 hover:bg-slate-800 hover:text-white rounded-lg transition-colors">
                         <FileBarChart size={20} />
                         <span className="font-medium">Reports</span>
+                    </Link>
+                    <Link href="/analytics" onClick={closeSidebar} className="flex items-center gap-3 px-4 py-3 hover:bg-slate-800 hover:text-white rounded-lg transition-colors">
+                        <FileStack size={20} />
+                        <span className="font-medium">All Student Analytics</span>
+                    </Link>
+                    <Link href="/defaulters" onClick={closeSidebar} className="flex items-center gap-3 px-4 py-3 hover:bg-slate-800 hover:text-white rounded-lg transition-colors">
+                        <SquareCenterlineDashedHorizontalIcon size={20} />
+                        <span className="font-medium">Attendance Bellow 75 %</span>
                     </Link>
                 </nav>
 
