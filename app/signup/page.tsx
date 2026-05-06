@@ -93,7 +93,7 @@ const SignUp = () => {
                                 onChange={handleChange}
                                 required
                                 className="w-full pl-10 pr-4 py-2.5 bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 text-slate-900 dark:text-white transition-colors"
-                                placeholder="Charan"
+                                placeholder="Enter Your name"
                             />
                         </div>
                     </div>
@@ -112,7 +112,7 @@ const SignUp = () => {
                                 onChange={handleChange}
                                 required
                                 className="w-full pl-10 pr-4 py-2.5 bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 text-slate-900 dark:text-white transition-colors uppercase"
-                                placeholder="235U1A0554"
+                                placeholder="235U1A0XXX"
                             />
                         </div>
                     </div>
@@ -131,7 +131,7 @@ const SignUp = () => {
                                 onChange={handleChange}
                                 required
                                 className="w-full pl-10 pr-4 py-2.5 bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 text-slate-900 dark:text-white transition-colors"
-                                placeholder="vinildev.io@gmail.com"
+                                placeholder="example@gmail.com"
                             />
                         </div>
                     </div>

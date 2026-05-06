@@ -108,7 +108,7 @@ export default function ProfileTab({ showStatus }: ProfileTabProps) {
                 <button
                     type="submit"
                     disabled={isLoading}
-                    className="flex items-center gap-2 px-8 py-3.5 bg-blue-600 hover:bg-blue-700 disabled:bg-slate-300 dark:disabled:bg-slate-800 text-white rounded-xl font-bold transition-all shadow-lg shadow-blue-500/20 active:scale-95"
+                    className="flex items-center cursor-pointer gap-2 px-8 py-3.5 bg-blue-600 hover:bg-blue-700 disabled:bg-slate-300 dark:disabled:bg-slate-800 text-white rounded-xl font-bold transition-all shadow-lg shadow-blue-500/20 active:scale-95"
                 >
                     {isLoading ? <Loader2 className="animate-spin" size={18} /> : <Save size={18} />}
                     Update Profile

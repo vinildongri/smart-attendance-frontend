@@ -136,7 +136,7 @@ const Header = ({ toggleSidebar }: HeaderProps) => {
 
                                     <button
                                         onClick={() => {
-                                            router.push("/profile");
+                                            router.push("/settings");
                                             setOpenProfile(false);
                                         }}
                                         className="flex cursor-pointer items-center gap-3 w-full text-left px-4 py-3 text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-gray-800/80 transition-colors"

@@ -5,7 +5,8 @@ import {
     LayoutDashboard, GraduationCap, Users,
     ScanFace, FileBarChart, Settings, LogOut, X,
     FileStack,
-    SquareCenterlineDashedHorizontalIcon
+    SquareCenterlineDashedHorizontalIcon,
+    TrendingUp
 } from "lucide-react";
 
 interface SidebarProps {
@@ -75,6 +76,10 @@ const Sidebar = ({ isOpen, closeSidebar }: SidebarProps) => {
                     <Link href="/defaulters" onClick={closeSidebar} className="flex items-center gap-3 px-4 py-3 hover:bg-slate-800 hover:text-white rounded-lg transition-colors">
                         <SquareCenterlineDashedHorizontalIcon size={20} />
                         <span className="font-medium">Attendance Bellow 75 %</span>
+                    </Link>
+                    <Link href="/student-analytics" onClick={closeSidebar} className="flex items-center gap-3 px-4 py-3 hover:bg-slate-800 hover:text-white rounded-lg transition-colors">
+                        <TrendingUp size={20} />
+                        <span className="font-medium">Student Analytics</span>
                     </Link>
                 </nav>
 
